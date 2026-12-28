@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Employee Management</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<main>
+			<h1>Employees</h1>
+			<div class="scroll" tabindex="0" role="region" aria-label="Employee table">
+				<table>
+					<caption>
+						Employee directory
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">ID</th>
+							<th scope="col">Name</th>
+							<th scope="col">Department</th>
+							<th scope="col">Status</th>
+							<th scope="col">Salary (PKR)</th>
+							<th scope="col">City</th>
+						</tr>
+					</thead>
+					<tbody id="employee-body"></tbody>
+				</table>
+			</div>
+
+			<h2>Department summary</h2>
+			<ul id="summary"></ul>
+		</main>
+	</body>
+</html>
